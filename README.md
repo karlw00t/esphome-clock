@@ -4,6 +4,10 @@ copy the bitbang filder up to home assistant.
 
 scp -r .\bitbang root@ha.jkncp.be:/config/esphome        
 
+link to clock 
+[affilate link on Amazon](https://www.amazon.com/dp/B0BDV6CD5H?tag=karlsstore-20)
+
+
 
 yaml things for home assistant:
 

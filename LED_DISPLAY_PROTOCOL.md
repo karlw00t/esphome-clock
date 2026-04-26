@@ -1,3 +1,5 @@
+this is AI slop, might be useful, but don't trust this file
+
 # LED Display Protocol
 
 Reverse-engineered from logic analyser captures of a custom LED clock display.

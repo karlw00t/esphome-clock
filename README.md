@@ -1,8 +1,4 @@
-Deploy:
-
-copy the bitbang filder up to home assistant.
-
-scp -r .\bitbang root@ha.jkncp.be:/config/esphome        
+The purpose of this library is to take the below clock and sync it to an SMTP server. This uses ESPHome and Home Assisant to set the clock time and brightness.   
 
 link to clock 
 [affilate link on Amazon](https://www.amazon.com/dp/B0BDV6CD5H?tag=karlsstore-20)
